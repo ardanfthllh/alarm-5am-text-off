@@ -1,7 +1,7 @@
 """The 5 A.M. Alarm Clock Text-Off - make.fun entry.
 
 Writes one short funny line to /output/entry.txt: the text a cheerful,
-faintly smug alarm clock would send its owner at 5 A.M.
+quietly smug alarm clock would send its owner at 5 A.M.
 
 Design notes:
 - No snooze-button material; the judge has heard it twice.
